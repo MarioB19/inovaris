@@ -16,7 +16,7 @@ const steps = [
   {
     num: "03",
     title: "Evolucionamos la solución",
-    desc: "Convertimos los métodos que más funcionan en herramientas automatizadas (Micro-SaaS).",
+    desc: "Convertimos los métodos más efectivos en herramientas automatizadas (Micro-SaaS) o automatizaciones con Inteligencia Artificial.",
   },
   {
     num: "04",

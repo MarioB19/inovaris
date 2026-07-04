@@ -8,11 +8,11 @@ import { cn } from "@/lib/utils";
 const faqs = [
   {
     question: "¿Qué tipo de productos vende Inovaris?",
-    answer: "Creamos Micro-SaaS (software de propósito específico) e infoproductos (conocimiento accionable y plantillas) para resolver problemas concretos de forma ágil y profesional."
+    answer: "Creamos Micro-SaaS (software de propósito específico), infoproductos (conocimiento accionable y plantillas) y automatizaciones de IA (agentes y flujos inteligentes) para resolver problemas concretos de forma ágil y profesional."
   },
   {
-    question: "¿Cuál es la diferencia entre sus infoproductos y sus Micro-SaaS?",
-    answer: "Los infoproductos son guías, bases de datos o sistemas listos para aplicar manualmente. Los Micro-SaaS son herramientas en la nube que automatizan ese trabajo pesado por ti."
+    question: "¿Cuál es la diferencia entre sus productos (Micro-SaaS, Infoproductos y Automatizaciones IA)?",
+    answer: "Los infoproductos son guías, bases de datos o plantillas para aplicar manualmente. Los Micro-SaaS son herramientas en la nube que automatizan tareas específicas por ti. Las Automatizaciones de IA son sistemas inteligentes a medida que toman decisiones, procesan información y ejecutan tareas complejas de forma autónoma."
   },
   {
     question: "¿Los productos están en español?",

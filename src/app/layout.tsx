@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Inovaris | Herramientas Digitales Prácticas",
-  description: "Descubre nuestro ecosistema de Micro-SaaS e infoproductos diseñados para resolver problemas reales. Sin rodeos, sin humo. Solo soluciones ágiles.",
+  description: "Descubre nuestro ecosistema de Micro-SaaS, infoproductos y automatizaciones con IA diseñados para resolver problemas reales. Sin rodeos, sin humo. Solo soluciones ágiles.",
 };
 
 export default function RootLayout({

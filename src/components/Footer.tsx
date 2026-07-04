@@ -13,7 +13,7 @@ export function Footer() {
               INOVARIS
             </Link>
             <p className="text-text-secondary text-sm font-light mb-6">
-              Soluciones digitales para problemas reales.
+              Soluciones digitales y automatizaciones inteligentes para problemas reales.
             </p>
           </div>
           
@@ -23,6 +23,7 @@ export function Footer() {
               <li><Link href="#productos" className="text-text-secondary hover:text-primary transition-colors text-sm">Catálogo de Productos</Link></li>
               <li><Link href="#ecosistema" className="text-text-secondary hover:text-primary transition-colors text-sm">Micro-SaaS</Link></li>
               <li><Link href="#ecosistema" className="text-text-secondary hover:text-primary transition-colors text-sm">Infoproductos</Link></li>
+              <li><Link href="#ecosistema" className="text-text-secondary hover:text-primary transition-colors text-sm">Automatizaciones IA</Link></li>
               <li><Link href="#laboratorio" className="text-text-secondary hover:text-primary transition-colors text-sm">Laboratorio (Roadmap)</Link></li>
             </ul>
           </div>

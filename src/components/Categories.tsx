@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Zap, BookOpen, FlaskConical } from "lucide-react";
+import { Zap, BookOpen, Brain, FlaskConical } from "lucide-react";
 
 const categories = [
   {
@@ -17,6 +17,13 @@ const categories = [
     subtitle: "Conocimiento accionable.",
     description: "Guías, plantillas y sistemas listos para implementar de inmediato. Destilamos procesos complejos en pasos simples para que pases de la teoría a la práctica y veas resultados.",
     benefit: "Cero relleno. 100% ejecución."
+  },
+  {
+    icon: Brain,
+    title: "Automatizaciones IA",
+    subtitle: "Sistemas inteligentes.",
+    description: "Flujos de trabajo e integraciones a medida con Inteligencia Artificial. Automatiza atención al cliente, captación, generación de contenido o tareas manuales para liberar tu tiempo.",
+    benefit: "Escalabilidad e inteligencia x10."
   },
   {
     icon: FlaskConical,
@@ -36,7 +43,7 @@ export function Categories() {
           <p className="text-lg text-text-secondary">Diseñados para adaptarse a tu nivel de necesidad</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {categories.map((cat, index) => (
             <motion.div
               initial={{ opacity: 0, y: 20 }}

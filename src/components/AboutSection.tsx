@@ -25,7 +25,7 @@ export function AboutSection() {
                 infoproductos directos y accionables.
               </p>
               <p>
-                Si la solución exige más, la evolucionamos a un Micro-SaaS completo.
+                Si la solución exige automatización o inteligencia, la evolucionamos a un Micro-SaaS completo o implementamos sistemas avanzados con Inteligencia Artificial.
               </p>
               <div className="p-6 bg-background rounded-xl border border-white/5 mt-8">
                 <p className="text-white font-medium mb-2">¿El resultado para ti?</p>
@@ -75,8 +75,8 @@ export function AboutSection() {
               <div className="flex items-center gap-4 p-4 rounded-2xl bg-primary/20 border border-primary/30 shadow-xl shadow-primary/10 ml-16 transform transition-transform hover:scale-105">
                 <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary">3</div>
                 <div>
-                  <h3 className="text-white font-medium">Micro-SaaS</h3>
-                  <p className="text-sm text-text-secondary">Automatización completa</p>
+                  <h3 className="text-white font-medium">Micro-SaaS & Automatizaciones IA</h3>
+                  <p className="text-sm text-text-secondary">Automatización e inteligencia completa</p>
                 </div>
               </div>
             </div>

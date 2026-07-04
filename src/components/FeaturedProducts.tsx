@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Zap, FileText, Beaker, ArrowRight } from "lucide-react";
+import { Zap, FileText, Brain, ArrowRight } from "lucide-react";
 
 const placeholderProducts = [
   {
@@ -23,11 +23,11 @@ const placeholderProducts = [
   },
   {
     id: 3,
-    tag: "🧪 En validación",
-    name: "Proyecto Alpha",
-    benefit: "Herramienta simplificada para gestionar una nueva necesidad emergente.",
-    cta: "Anotarme a la lista",
-    icon: Beaker
+    tag: "🤖 Automatización IA",
+    name: "Sistemas & Agentes de IA",
+    benefit: "Agentes y flujos a medida para delegar atención al cliente, captación o tareas repetitivas.",
+    cta: "Ver demo",
+    icon: Brain
   }
 ];
 

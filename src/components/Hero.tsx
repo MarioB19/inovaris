@@ -37,7 +37,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mt-4 text-lg md:text-xl text-text-secondary max-w-2xl mx-auto font-light leading-relaxed mb-10"
         >
-          Descubre nuestro ecosistema de Micro-SaaS e infoproductos diseñados para resolver problemas reales. Sin rodeos, sin humo. Solo soluciones ágiles, simples y listas para usar.
+          Descubre nuestro ecosistema de Micro-SaaS, infoproductos y automatizaciones de IA diseñados para resolver problemas reales. Sin rodeos, sin humo. Solo soluciones ágiles, simples y listas para usar.
         </motion.p>
 
         <motion.div
